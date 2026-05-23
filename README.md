@@ -1,1 +1,0 @@
-# tendery-na-uslugi
